@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WOW Bar Restaurante · Menú</title>
+  <meta name="description" content="Menú · WOW Bar Restaurante (Leganés, Madrid)" />
+  <style>
+    :root{
+      --bg1:#f3ead8;
+      --bg2:#efe2cb;
+      --text:#111827;
+      --muted:#6b7280;
+      --line:#d7c6a7;
+      --card:rgba(255,255,255,.62);
+      --accent:#8b6b3f;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background:
+        radial-gradient(circle at 15% 20%, var(--bg2) 0, transparent 55%),
+        radial-gradient(circle at 85% 30%, #f7efe1 0, transparent 50%),
+        radial-gradient(circle at 25% 85%, #f7efe1 0, transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      min-height:100vh;
+    }
+    .wrap{max-width:1020px;margin:0 auto;padding:26px 16px 70px}
+    .sheet{
+      background: rgba(255,255,255,.50);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 18px 22px;
+      backdrop-filter: blur(2px);
+      box-shadow: 0 10px 30px rgba(17,24,39,.08);
+    }
+    header{
+      display:flex;gap:16px;align-items:center;justify-content:space-between;
+      padding: 6px 6px 14px;
+      border-bottom:1px solid var(--line);
+      margin-bottom:14px;
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .seal{
+      width:56px;height:56px;border-radius:14px;
+      border:1px solid var(--line);
+      display:grid;place-items:center;
+      color:var(--accent);
+      background: rgba(255,255,255,.65);
+      font-weight:900;letter-spacing:.12em;
+    }
+    .titleblock{display:flex;flex-direction:column;gap:4px}
+    .wow{font-weight:900;letter-spacing:.12em;font-size:22px;line-height:1}
+    .sub{color:var(--muted);font-size:13px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+    .chip{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.65);
+      padding:7px 10px;border-radius:999px;
+      font-size:12px;color:var(--muted)
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:14px;
+    }
+    @media (max-width: 920px){
+      .grid{grid-template-columns:repeat(2, minmax(0,1fr));}
+      header{flex-direction:column;align-items:flex-start}
+      .chips{justify-content:flex-start}
+    }
+    @media (max-width: 560px){
+      .grid{grid-template-columns:1fr;}
+    }
+
+    section{
+      border:1px solid var(--line);
+      border-radius:16px;
+      background: var(--card);
+      overflow:hidden;
+    }
+    .sec-h{
+      padding:10px 12px;
+      background: linear-gradient(90deg, rgba(139,107,63,.16), rgba(139,107,63,0));
+      border-bottom:1px solid rgba(215,198,167,.8);
+    }
+    h2{
+      margin:0;
+      font-size:12px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+    }
+    .sec-body{padding:10px 14px 12px}
+    ul{margin:0;padding-left:18px}
+    li{margin:0 0 6px;line-height:1.35}
+    .disclaimer{
+      margin: 0 6px 14px;
+      padding: 10px 12px;
+      border: 1px dashed rgba(215,198,167,.9);
+      border-radius: 14px;
+      background: rgba(255,255,255,.55);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="sheet">
+      <header>
+        <div class="brand">
+          <div class="seal">WOW</div>
+          <div class="titleblock">
+            <div class="wow">WOW BAR RESTAURANTE</div>
+            <div class="sub">Menú · Leganés, Madrid</div>
+          </div>
+        </div>
+        <div class="chips">
+          <div class="chip">WHY NOT NOW</div>
+          <div class="chip">Para llevar · Recogida</div>
+          <div class="chip">Dine-in · Delivery</div>
+        </div>
+      </header>
+
+      <div class="disclaimer">
+        En caso de alergia o intolerancia alimentaria, consulte con nuestro personal.
+      </div>
+
+      <div class="grid">
+
+        <section><div class="sec-h"><h2>Entrantes</h2></div><div class="sec-body"><ul>
+          <li>Rollitos de primavera</li>
+          <li>Rollitos vietnamitas</li>
+          <li>Gyoza de pollo</li>
+          <li>Pan chino</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Ensaladas</h2></div><div class="sec-body"><ul>
+          <li>Ensalada china</li>
+          <li>Ensalada césar</li>
+          <li>Wakame</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Sopas</h2></div><div class="sec-body"><ul>
+          <li>Sopa agripicante</li>
+          <li>Sopa miso</li>
+          <li>Sopa con tomate y huevo</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Arroces y tallarines</h2></div><div class="sec-body"><ul>
+          <li>Arroz de la casa</li>
+          <li>Arroz tres delicias</li>
+          <li>Arroz con piña</li>
+          <li>Arroz con curry</li>
+          <li>Tallarines salteados</li>
+          <li>Fideo de la casa</li>
+          <li>Yakisoba</li>
+          <li>Udon</li>
+          <li>Kubak</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Pollo</h2></div><div class="sec-body"><ul>
+          <li>Pollo al limón</li>
+          <li>Pollo con bambú y setas</li>
+          <li>Tiras de pollo</li>
+          <li>Wok de pollo</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Ternera</h2></div><div class="sec-body"><ul>
+          <li>Ternera salteada con comino</li>
+          <li>Ternera con bambú y setas</li>
+          <li>Ternera con patatas</li>
+          <li>Wok de ternera</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Cerdo</h2></div><div class="sec-body"><ul>
+          <li>Cerdo agridulce</li>
+          <li>Cerdo estilo Guobao</li>
+          <li>Cerdo en tiras con salsa Pekín</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Pato</h2></div><div class="sec-body"><ul>
+          <li>Pato Pekín</li>
+          <li>Pato cantonés</li>
+          <li>Pato con limón</li>
+          <li>Pato con naranja</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Gambas y marisco</h2></div><div class="sec-body"><ul>
+          <li>Gambas agridulce</li>
+          <li>Gambas rebozadas</li>
+          <li>Wok de gambas</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Verduras y tofu</h2></div><div class="sec-body"><ul>
+          <li>Tofu picante</li>
+          <li>Wok de verduras</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Hamburguesas</h2></div><div class="sec-body"><ul>
+          <li>Hamburguesa de vacuno</li>
+          <li>Hamburguesa de pollo crispy</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Raciones</h2></div><div class="sec-body"><ul>
+          <li>Patatas WOW</li>
+          <li>Alitas</li>
+          <li>Croquetas</li>
+          <li>Bravioli</li>
+          <li>Salchipapas</li>
+          <li>Oreja</li>
+          <li>Bravas</li>
+          <li>Chocos</li>
+          <li>Calamares</li>
+        </ul></div></section>
+
+        <section><div class="sec-h"><h2>Bocadillos</h2></div><div class="sec-body"><ul>
+          <li>Bocadillo WOW</li>
+          <li>Bocadillo bacon</li>
+          <li>Bocadillo lomo</li>
+          <li>Bocadillo vegetal pollo</li>
+          <li>Bocadillo vegetal atún</li>
+          <li>Bocadillo chorizo</li>
+        </ul></div></section>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
